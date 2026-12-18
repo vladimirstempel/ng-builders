@@ -120,6 +120,10 @@ All options of [`@angular/build:application`](https://angular.dev/reference/conf
 - `sourceMap`: writes source maps for the scripts (`sourceMap.scripts` and `sourceMap.hidden` when it is an object).
 - `tsConfig`: used for type checking of the scripts.
 
+## Support
+
+If this builder is useful to you, please give it a star on [GitHub](https://github.com/vladimirstempel/ng-builders). It helps other people find it.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
